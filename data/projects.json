@@ -1,0 +1,90 @@
+[
+  {
+    "id": "siteflows",
+    "title": "Siteflows Manager",
+    "description": "Multilingual management dashboard with secure login and server-side rendering for fast, SEO-friendly pages.",
+    "image_url": "/projects/siteflows.svg",
+    "tech_tags": [
+      "Next.js",
+      "B2B SaaS",
+      "SSR",
+      "Multilingual"
+    ],
+    "live_url": "https://manager.siteflows.ai",
+    "github_url": null,
+    "featured": true,
+    "created_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "nortra",
+    "title": "Nortra.ai",
+    "description": "Responsive, performance-focused user interface for an AI-focused web platform.",
+    "image_url": "/projects/nortra.svg",
+    "tech_tags": [
+      "Next.js",
+      "AI Platform",
+      "Responsive"
+    ],
+    "live_url": "https://nortra.ai",
+    "github_url": null,
+    "featured": false,
+    "created_at": "2026-11-01T00:00:00Z"
+  },
+  {
+    "id": "sentinelkids",
+    "title": "SentinelKids",
+    "description": "Dual-app parental control with real-time location, screen-time management and content filtering.",
+    "image_url": "/projects/sentinelkids.svg",
+    "tech_tags": [
+      "React Native",
+      "Mobile",
+      "Real-time"
+    ],
+    "live_url": null,
+    "github_url": null,
+    "featured": false,
+    "created_at": "2026-10-01T00:00:00Z"
+  },
+  {
+    "id": "roosbrothers",
+    "title": "RoosBrothers",
+    "description": "Android shopping app with product discovery, cart management and checkout.",
+    "image_url": "/projects/roosbrothers.svg",
+    "tech_tags": [
+      "React Native",
+      "E-commerce"
+    ],
+    "live_url": null,
+    "github_url": null,
+    "featured": false,
+    "created_at": "2026-09-01T00:00:00Z"
+  },
+  {
+    "id": "boldwellness",
+    "title": "Bold Wellness",
+    "description": "Responsive storefront with product listings, filtering and a cart-to-checkout flow.",
+    "image_url": "/projects/boldwellness.svg",
+    "tech_tags": [
+      "React.js",
+      "E-commerce"
+    ],
+    "live_url": "https://boldwellness.us",
+    "github_url": null,
+    "featured": false,
+    "created_at": "2026-08-01T00:00:00Z"
+  },
+  {
+    "id": "events",
+    "title": "Event Management",
+    "description": "Event creation, attendee registration and automated e-ticket generation.",
+    "image_url": "/projects/events.svg",
+    "tech_tags": [
+      "React.js",
+      "E-ticketing"
+    ],
+    "live_url": null,
+    "github_url": null,
+    "featured": false,
+    "created_at": "2026-07-01T00:00:00Z"
+  }
+]
